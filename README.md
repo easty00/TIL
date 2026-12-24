@@ -1,30 +1,37 @@
 # TIL
+
 Today I Learned - 그날 공부한 내용 정리
+
 LG CNS 7기 과정에서 매일 배운 내용과 실습 코드를 기록하는 저장소입니다.
 
 👤 작성자: [easty00](https://github.com/easty00)
+
 📒 노션 TIL: [전체 학습 기록 보기](https://app.notion.com/p/LG-CNS-7-TIL-3f1ec3dceb8b8002b98de0f1bac5c7f3?source=copy_link)
 
 ---
 
 ## 📁 폴더 구조
+
 ```
 TIL/
 ├── TIL/          날짜별 학습 기록 (YYYY-MM-DD.md)
 │   ├── 사전교육/  사전 온라인 교육 (10.07 ~ 10.22)
 │   │   └── data/       캡처 이미지
 │   └── 본과정/    본과정 (10.23 ~)
-│       └── images/     날짜별 정리 그림
+│       └── images/     날짜별 그림·화면 (YYYY-MM-DD/)
 ├── practice/     사전교육 단계별 실습 코드
 │   ├── web/      웹 서비스 이해
 │   ├── git/      Git
 │   ├── java/     Java
 │   └── react/    React
-├── 실습/          본과정 수업 실습 코드 (YYYYMMDD/)
+├── 실습/          본과정 초반 수업 실습 코드 (YYYYMMDD/). 이후 실습은 아래 커리큘럼의 실습 레포
 └── 필기/          필기 자료
 ```
 
 ## 🗂️ 커리큘럼
+
+### 사전 온라인 교육
+
 | 단계 | 내용 | 실습 |
 |---|---|---|
 | STEP 1 | 웹 서비스 이해 | [web](./practice/web) |
@@ -32,9 +39,24 @@ TIL/
 | STEP 3 | 백엔드 기초 Java | [java](./practice/java) |
 | STEP 4 | 프론트엔드 React | [react](./practice/react) |
 
+### 본과정
+
+| 기간 | 내용 | 실습 |
+|---|---|---|
+| 10.23 · 10.26 | 특강 (AI 트렌드 · 부트캠프 활용법 · 클라우드 트렌드) | - |
+| 10.27 ~ 11.09 | AI 서비스를 위한 프론트엔드 (HTML · CSS · JS · React · Next.js) | [실습](./실습) · [lg-front-app](https://github.com/easty00/lg-front-app) |
+| 11.10 ~ 11.13 | 프론트엔드 파일럿 프로젝트 | [lgcns-mini-project-1](https://github.com/lgcns-mjp1-team/lgcns-mini-project-1) |
+| 11.16 ~ 11.23 | AI 서비스 개발을 위한 백엔드 I : Java · 스프링 프레임워크 | [JavaSE_Project](https://github.com/easty00/JavaSE_Project) · [SpringFramwork5_Project](https://github.com/easty00/SpringFramwork5_Project) |
+| 11.24 ~ 12.09 | 백엔드 I : 스프링 부트 | [SpringBoot4_Project](https://github.com/easty00/SpringBoot4_Project) |
+| 12.10 ~ 12.15 | 백엔드 I : Spring AI | [SpringAI_Project](https://github.com/easty00/SpringAI_Project) |
+| 12.15 ~ 12.21 | 미니 프로젝트 : Spring AI 기술 블로그 서비스 | [lgcns07-back01](https://github.com/lgcns07-back01/lgcns07-back01) |
+| 12.22 | DevOps Tools 특강 | [DevOps-Class](https://github.com/easty00/DevOps-Class) |
+| 12.23 ~ | MSA | [MSA-Class](https://github.com/easty00/MSA-Class) |
+
 ## 📝 TIL 목록
 
 ### 사전 온라인 교육
+
 | 날짜 | 주제 |
 |---|---|
 | [10.07](./TIL/사전교육/2026-10-07.md) | 0일차 사전준비 |
@@ -47,6 +69,7 @@ TIL/
 | [10.22](./TIL/사전교육/2026-10-22.md) | 7일차 STEP 3, STEP 4 |
 
 ### 본과정
+
 | 날짜 | 주제 |
 |---|---|
 | [10.23](./TIL/본과정/2026-10-23.md) | 1일차 AI 트렌드 특강 : 생성형 AI를 넘어 행동하는 Agent의 시대로 |
@@ -90,5 +113,8 @@ TIL/
 | [12.16](./TIL/본과정/2026-12-16.md) | 39일차 미니 프로젝트 2일차 (공통 응답 data·code·message·errors · 에러 코드 COMMON_001 도메인_번호 · API 명세 노션 데이터베이스 이전 · 팀 레포 로컬 실행 Docker pgvector·.env·appdb · 댓글 등록·수정·삭제 API · author 중첩 DTO · COMMENT_001 403·COMMENT_002 404 · git push -u upstream · Postman 성공·실패 테스트 · 게시글 PR #29 임시 댓글 코드 충돌 · CommentService 테스트 8개 @SpringBootTest·@Nested·assertThatThrownBy · Postman 컬렉션·Publish docs) |
 | [12.17](./TIL/본과정/2026-12-17.md) | 40일차 미니 프로젝트 3일차 (게시글 PR #29 병합·IntelliJ 충돌 해결 · 댓글에 게시글 연결 @ManyToOne·columnDefinition TEXT · CodeRabbit 리뷰 · saveAndFlush·updatedAt · 댓글 PR #35 병합 · 프론트 .env.local·npm run dev · PR base main→develop · 백엔드 개발 명세서·API 설계서 · 벡터 DB 문서 적재 --demo=ingest · 컨트롤러 테스트 @WebMvcTest 시작 · 임시저장 API 6개 명세·version·requestId · 로그인 응답 isAdmin·CustomUserDetails·@JsonProperty) |
 | [12.18](./TIL/본과정/2026-12-18.md) | 41일차 미니 프로젝트 4일차 (댓글 컨트롤러 테스트 11개 @WebMvcTest·@MockitoBean · PR base 바로잡기 · API 설계서 version·POST_004 · 공식 문서 검색 API · 데이터베이스 설계서·ERD HeidiSQL→dbdiagram.io · ddl-auto=update · 두 브랜치 충돌 보고서 · 화면 QA F12 Network·204·409 · sessionStorage 탭별 로그인 · 에디터 빈 줄 등록 막힘 F11 · 16시 기능 마감·develop→main · 발표 자료 계획서·시안·템플릿 · 구글 슬라이드·388D37 · 챗봇 GIF) |
+| [12.19](./TIL/본과정/2026-12-19.md) | 주말 미니 프로젝트 발표 자료 (게시글 담당 팀원 장 1장으로 · 팀원 소감 50초 글·1초에 6자 · 내 댓글 장 세 겹으로 지키기·대본 먼저 쓰기 · 장 제목 = 질문의 답 + 부제목 · 프론트 두 장 XSS·마크다운·sessionStorage · 388D37·Noto Sans KR 디자인 통일 · 구글 슬라이드 페이드 전환·모핑 없음 · 7 ~ 9쪽 시스템 아키텍처 · 2 ~ 5쪽 개요 · 팀 구성 장 게시글 목록 모양) |
 | [12.21](./TIL/본과정/2026-12-21.md) | 42일차 미니 프로젝트 5일차 (시연 데이터 SQL·FOREIGN_KEY_CHECKS·TRUNCATE·source · 15초 자동 임시저장 · 근거 없으면 모른다고 답하는 챗봇 · 요약 기록이 남아 원문 그대로 돌아옴 · 자료에 없는 질문 장면 추가 촬영 · 강사님 점검·소감 느낀 점+개선할 점 · HTTP 상태 코드 vs 팀 에러 코드·handleMvcError · DTO 흐름 · @ManyToOne 단방향 · Django · 1조 발표 · 사전 시험·MSA·모놀리식 · 백엔드 과정 마무리 · 프로젝트 회고) |
 | [12.22](./TIL/본과정/2026-12-22.md) | 43일차 DevOps Tools 특강 (DevOps 한 문장·CALMS·끝나지 않는 루프·CI/CD·DORA 지표 · Git 네 개의 공간·.git 폴더 · gradlew 실행 권한·그래들 래퍼 · /version v1→v2 브랜치·버전 · clean test bootJar · .gitignore·YAML · 충돌·커밋 메시지 · 깃랩·백준허브 · Docker 이미지·컨테이너·Dockerfile JRE·non-root · 온프레미스 vs 클라우드·IaC · AWS 서비스·IAM 최소 권한·EC2·SSH·보안 그룹 · 인스턴스 중지·종료 · GitHub Actions ci.yml·Secret·deploy.yml·OIDC · productive-box로 본 워크플로우 · 배포 방식 진화 4단계·ECR·SHA 고정·롤백 · Jenkins·Jenkinsfile · 운영 로그·헬스체크·지표·알림·Spring Actuator · 무중단 배포 롤링·블루그린·카나리) |
+| [12.23](./TIL/본과정/2026-12-23.md) | 44일차 MSA 1일차 (모놀리식으로 시작 · SOA·ESB · MSA의 문제 관리·비용·보상 트랜잭션 · 서비스마다 DB·정합성 · 단계적 전환 · VS Code JDK 21·REST Client·Spring Boot Extension Pack · gradle.properties JDK 경로 · Docker Desktop 엔진 · Todo Tree ripgrep · 주문 엔티티 @ManyToOne LAZY·of · 쿼리 메서드 findByMemberId·JPQL · record 접근자 req.memberId() · decreaseStock 409 · stream()·map·toList · @ResponseStatus 201·@RequestParam · 405 Method Not Allowed · 원산지 추가·부하 측정 simulateProcessingTime · ExecutionPolicy Bypass · 바텀업 vs 탑다운 · 싱글톤·final · Optional·orElseThrow · @Transactional(readOnly) · @RequiredArgsConstructor·@NoArgsConstructor·@AllArgsConstructor · ResponseEntity·제네릭 T · var) |
+| [12.24](./TIL/본과정/2026-12-24.md) | 45일차 MSA 2일차 (수업 전 문답 · Life-fit과 MSA 비교 · 더티 체킹·롤백 · 스트랭글러 피그·빅뱅·병렬 실행 · 레거시 · depends_on·헬스체크 · 포트 3307→3306 · jar·이미지·컨테이너 · 실습 A-1 H2→MariaDB·ddl-auto update·DataInitializer·SHOW TABLES · RestClient·WebClient·DTO로 주고받기 · PATCH · DTO record · 주문 DB 분리 · 논리적 vs 물리적 분리·디스크 헤드 · 로드밸런서·서비스 디스커버리 · 분산락·비관락·낙관락 · 플러그인·마이크로커널 아키텍처 · 실습 A-2 order-service·OrderServiceApplication·requests.http · 실습 A-4 order-db·memberId만 남기기·옛 주문 옮기기) |
