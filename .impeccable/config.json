@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "docs/images/2026-12-29/06-self-run-vs-platform.html"
+        ],
+        "createdAt": "2026-12-29T11:28:21.604Z",
+        "reason": "CLAUDE.md project rule: lecture figures are redrawn in the light-purple (연보라) theme shared by all dated figures"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "docs/images/2026-12-29/28-memo-heartbeat-healthcheck.html"
+        ],
+        "createdAt": "2026-12-29T11:28:22.666Z",
+        "reason": "CLAUDE.md project rule: lecture figures are redrawn in the light-purple (연보라) theme shared by all dated figures"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/images/2026-12-29/04-fit-conditions.html"
+        ],
+        "createdAt": "2026-12-29T11:28:23.625Z",
+        "reason": "flagged element is the 30px round check/cross badge (icon glyph centered in a circle), containers have 14-20px padding; static explainer figure"
+      }
+    ]
+  }
+}
